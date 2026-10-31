@@ -27,11 +27,11 @@
 			"@modelcontextprotocol/client": "2.0.0",
 			"@modelcontextprotocol/server": "2.0.0",
 			"@empyria/classification": "0.1.14",
-			"@empyria/common": "0.3.17",
-			"@empyria/moleculer": "0.1.28",
-			"@empyria/restate": "0.4.30",
-			"@empyria/mcp": "0.1.28",
-			"@empyria/webui": "0.1.33"
+			"@empyria/common": "0.3.18",
+			"@empyria/moleculer": "0.1.29",
+			"@empyria/restate": "0.4.31",
+			"@empyria/mcp": "0.1.29",
+			"@empyria/webui": "0.1.34"
 		}
 	},
 	"scripts": {
@@ -46,15 +46,15 @@
 	},
 	"dependencies": {
 		"@empyria/classification": "0.1.14",
-		"@empyria/common": "0.3.17",
-		"@empyria/moleculer": "0.1.28",
-		"@empyria/restate": "0.4.30",
-		"@empyria/mcp": "0.1.28"
+		"@empyria/common": "0.3.18",
+		"@empyria/moleculer": "0.1.29",
+		"@empyria/restate": "0.4.31",
+		"@empyria/mcp": "0.1.29"
 	},
 	"devDependencies": {
 		"oxfmt": "catalog:",
 		"oxlint": "catalog:",
-		"nx": "24.0.2",
+		"nx": "24.0.3",
 		"rimraf": "6.1.3"
 	},
 	"engines": {
