@@ -29,7 +29,7 @@
 			"@empyria/classification": "0.1.14",
 			"@empyria/common": "0.3.18",
 			"@empyria/moleculer": "0.1.29",
-			"@empyria/restate": "0.4.31",
+			"@empyria/restate": "0.4.33",
 			"@empyria/mcp": "0.1.29",
 			"@empyria/webui": "0.1.34"
 		}
@@ -48,14 +48,14 @@
 		"@empyria/classification": "0.1.14",
 		"@empyria/common": "0.3.18",
 		"@empyria/moleculer": "0.1.29",
-		"@empyria/restate": "0.4.31",
+		"@empyria/restate": "0.4.33",
 		"@empyria/mcp": "0.1.29"
 	},
 	"devDependencies": {
 		"oxfmt": "catalog:",
 		"oxlint": "catalog:",
 		"nx": "24.0.3",
-		"rimraf": "6.1.3"
+		"rimraf": "6.1.4"
 	},
 	"engines": {
 		"bun": ">=1.4.2",
