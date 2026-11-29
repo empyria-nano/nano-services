@@ -29,7 +29,7 @@
 			"@empyria/classification": "0.1.16",
 			"@empyria/common": "0.3.20",
 			"@empyria/moleculer": "0.1.30",
-			"@empyria/restate": "0.4.41",
+			"@empyria/restate": "0.4.46",
 			"@empyria/mcp": "0.1.30",
 			"@empyria/webui": "0.1.36"
 		}
@@ -48,7 +48,7 @@
 		"@empyria/classification": "0.1.16",
 		"@empyria/common": "0.3.20",
 		"@empyria/moleculer": "0.1.30",
-		"@empyria/restate": "0.4.41",
+		"@empyria/restate": "0.4.46",
 		"@empyria/mcp": "0.1.30"
 	},
 	"devDependencies": {
